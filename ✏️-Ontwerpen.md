@@ -6,3 +6,4 @@ Ik heb voor dit project voor het overgrote gedeelte gebruik gemaakt van hetzelfd
 
 #### Detailpagina:
 
+<img width="700" src="https://github.com/boudewijnbout/the-web-is-for-everyone-chippr.dev/blob/main/public/images/IMG_0024.jpg">
